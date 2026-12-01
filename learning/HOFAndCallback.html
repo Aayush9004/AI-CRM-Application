@@ -1,0 +1,41 @@
+<script>
+
+    // here add function is high order function because it is taking function as a argument and here cb is callback function 
+    // a callback function is basically a function which we are calling inside high order function
+    // here a function a even return another function 
+
+
+
+
+
+
+    function add(a,b,cb){
+        const result= a+b;
+        cb(result);
+
+        return ()=>console.log(result);
+        
+
+    }
+
+    let resultFunction = add(8,7,()=>{});
+    resultFunction();
+
+    function showResult(result){
+        console.log(result);
+    }
+
+    add(3,4,showResult);
+
+    // console.log(add(10,12));
+
+    // add(11,11,function(value){
+    //     console.log(value);
+    // })
+
+
+    // add(11,11,(value)=>{
+    //     console.log(value);
+    // })
+
+</script>

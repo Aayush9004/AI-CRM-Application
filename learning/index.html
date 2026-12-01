@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Demo</title>
+</head>
+<body>
+    <!-- <h1>JavaScript Output</h1>
+    <p id="result"></p>
+
+    <script src="asynchronous.js"></script> -->
+
+    <script>
+        let a = 10;
+let b = 10;
+
+let result=a+b;
+
+ let getData = async ()=>{
+    let resultFromServer = await fetch(
+    "https://jsonplaceholder.typicode.com/posts"
+    );
+    console.log(await resultFromServer.json());
+} 
+
+getData();
+console.log(result)
+
+    </script>
+</body>
+</html>

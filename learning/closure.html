@@ -1,0 +1,67 @@
+<script>
+
+    // function main(){
+
+    //     let name="Aayush Singh";
+
+    //     function sayName(){
+    //         console.log(name);
+    //     }
+
+    //     return sayName;
+
+    // }
+
+    // let fn = main();
+    // fn();
+
+
+
+    // function adder(num){
+
+    //     function add(b){
+    //         console.log(num+b);
+            
+    //     }
+
+    //     return add;
+
+    // }
+
+    // let addTO5 = adder(5);
+    // let addTO10 = adder(10);
+
+    // addTO5(5);
+    // addTO5(15);
+
+    // addTO10(12);
+    // addTO10(10);
+
+
+
+    function makeCounter(){
+        let count=1;
+
+        function increment(){
+            console.log(count++);
+            
+        }
+ 
+        return increment;
+    }
+
+    const counter1 = makeCounter();
+    counter1();  
+    counter1();  
+    counter1();  
+
+
+
+
+
+
+
+
+
+
+</script>

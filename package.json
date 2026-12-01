@@ -1,0 +1,14 @@
+{
+  "name": "ai-crm-workspace",
+  "version": "1.0.0",
+  "description": "AI-Powered MERN CRM Full-Stack Workspace",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend/AICRMDashboard run dev",
+    "start:backend": "npm --prefix backend start",
+    "start:frontend": "npm --prefix frontend/AICRMDashboard run dev",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test",
+    "seed": "npm --prefix backend run seed"
+  }
+}
